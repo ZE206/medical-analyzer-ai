@@ -1,0 +1,13 @@
+streamlit
+python-dotenv
+pytesseract
+Pillow
+pdfplumber
+plotly
+pandas
+requests
+deep-translator
+crewai
+chromadb
+pydantic
+crewai-tools
